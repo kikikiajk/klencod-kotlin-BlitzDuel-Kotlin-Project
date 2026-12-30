@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle outer ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#00E5FF"
+        android:strokeWidth="2.5"
+        android:strokeAlpha="0.7"
+        android:pathData="M54,23 A31,31 0 0,1 85,54" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF3D7F"
+        android:strokeWidth="2.5"
+        android:strokeAlpha="0.7"
+        android:pathData="M54,85 A31,31 0 0,1 23,54" />
+    <!-- Golden lightning bolt -->
+    <path
+        android:fillColor="#FFD600"
+        android:pathData="M60,24 L37,58 L53,58 L47,84 L71,50 L55,50 Z" />
+    <!-- Inner white highlight on bolt -->
+    <path
+        android:fillColor="#FFF59D"
+        android:pathData="M56,31 L43,53 L55,53 L51,71 L64,53 L53,53 Z" />
+</vector>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="arena_bg">#0B0F1A</color>
+    <color name="player_one_cyan">#00E5FF</color>
+    <color name="player_two_coral">#FF3D7F</color>
+    <color name="gold_accent">#FFD600</color>
+</resources>
